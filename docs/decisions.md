@@ -2,6 +2,8 @@
 
 The full records are in the private design repository. Each one states the context, the options studied, the decision and its consequences.
 
+Beyond these ten records, every open question met during the build is answered by the owner as a numbered decision in a binding log, and every departure from the architecture is written down with its reason. By December 2026 the log holds 100 decisions.
+
 | ADR | Decision | In short |
 |---|---|---|
 | 001 | **Shared tables, composite keys, RLS with three roles** | All agencies in one database; isolation in layers so that a code mistake still cannot cross agencies. See [tenant-isolation.md](tenant-isolation.md) |

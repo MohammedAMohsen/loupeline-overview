@@ -72,7 +72,11 @@ flowchart TB
 | `certificates` | Certificate generation and the verification page |
 | `portal` | Every guest endpoint on the agency's subdomain (no tables of its own) |
 | `platform` | The platform owner's dashboard (no tables of its own) |
-| `demo` | The public demo |
+| `demo` | The public demo (*planned*, last backend slice) |
+
+One more app, `devdata`, holds only the development commands that seed agencies of realistic size for measurement.
+
+Today 15 of these apps exist (all but `demo`), with 37 database models between them.
 
 ### Three boundary decisions
 
