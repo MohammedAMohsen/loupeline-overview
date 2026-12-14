@@ -22,7 +22,7 @@ Each agency gets a review portal under its own name, logo and colours. Its clien
 | Automated tests | **2,268**, all passing, run in three configurations before every slice is accepted |
 | API checks | 416 automated Postman checks and 441 WebSocket checks, on a fresh database |
 | Data model | 37 database models across 15 Django apps (plus one for seed data) |
-| Mutation testing | A deliberate bug injected for every security and concurrency decision; each must make a test fail |
+| Mutation testing | A deliberate bug injected for every security and concurrency decision; each must make a test fail, or the reason it survives is written down |
 | Owner decisions | 100 recorded product, architecture and security decisions |
 
 ---
