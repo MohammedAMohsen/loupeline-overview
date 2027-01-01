@@ -136,7 +136,7 @@ The reasons behind these choices are in [Decisions](docs/decisions.md).
 
 Loupeline is an AI-augmented engineering project by **Mohammed Alaa Aldeen Mohsen**. He defined the product and its rules, is the architect of the system, and leads its tenant-isolation and security model. Before any code, the product was written down as an idea document, a decision log, a full architecture and a build plan split into slices.
 
-**An AI coding agent writes the code and its tests from these written specifications, and separate AI reviewer agents review it.** Mohammed sets the scope of each slice, answers every open question as a recorded decision, reads the reports and reviews, and decides when a slice is closed. Every slice goes through the same gate of tests, mutation testing, API checks and independent review. → [How Loupeline is engineered](docs/engineering.md)
+Mohammed took part in writing the base code of the project and some of its features. An AI coding agent writes the rest of the code and the tests from these written specifications, and separate AI reviewer agents review it. After the agent's tests pass, Mohammed tests each build himself, in stages, using Postman and the API documentation. Mohammed sets the scope of each slice, answers every open question as a recorded decision, reads the reports and reviews, and decides when a slice is closed. Every slice goes through the same gate of tests, mutation testing, API checks and independent review. → [How Loupeline is engineered](docs/engineering.md)
 
 ## In numbers
 

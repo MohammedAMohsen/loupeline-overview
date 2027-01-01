@@ -16,8 +16,8 @@ The project is run in written phases, each with its own document, and nothing mo
 
 Development is AI-augmented, and the split of work is written down:
 
-- **Mohammed (owner and architect)** defines the product and its rules, owns the architecture and the tenant-isolation and security model, fixes the scope of every slice, and answers every open question as a numbered, recorded decision: 130 by 1 January 2027. Those decisions are binding on every later phase. He decides when a slice is closed.
-- **An AI coding agent** writes the code and its tests for each slice from the written specifications, and writes the slice report.
+- **Mohammed (owner and architect)** defines the product and its rules, owns the architecture and the tenant-isolation and security model, fixes the scope of every slice, and answers every open question as a numbered, recorded decision: 130 by 1 January 2027. Those decisions are binding on every later phase. He decides when a slice is closed. He took part in writing the base code and some of the features, and after the agent's tests pass he tests each build himself, in stages, using Postman and the API documentation.
+- **An AI coding agent** writes the rest of the code and the tests for each slice from the written specifications, and writes the slice report.
 - **Separate AI reviewer agents**, which did not write the code, review each slice against the idea, the architecture and the decisions. Slices that open a new path to data get a second reviewer focused on isolation, security and concurrency.
 
 ## One slice at a time
