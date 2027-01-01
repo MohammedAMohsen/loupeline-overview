@@ -1,37 +1,27 @@
 <p align="center">
-  <img src="assets/hero/hero.png" alt="Loupeline: client review and approval for creative agencies" width="100%">
+  <img src="assets/hero/logo.png" alt="Loupeline" width="260">
 </p>
 
-<p align="center">
-  Each agency gets a review portal under its own name, logo and colours.<br>
-  Its clients pin comments on a design, compare versions and approve.<br>
-  Every final approval produces a certificate anyone can verify.
-</p>
+<h3 align="center">Client review and approval for creative agencies</h3>
+
+<br>
 
 <p align="center">
-  <b>In development, not launched.</b> The backend is built and tested. The screens are not started.
+  <a href="docs/status.md"><picture><source media="(max-width: 600px)" srcset="assets/hero/roadmap-phone.svg"><img src="assets/hero/roadmap.svg" alt="Roadmap. Build: idea and brand done, system architecture done, backend and API complete, UX/UI and frontend next. Release, all planned: testing and review, demo and beta, public launch, then improve and grow after launch." width="100%"></picture></a>
 </p>
 
-<p align="center">
-  <a href="docs/status.md"><picture><source media="(max-width: 600px)" srcset="assets/hero/roadmap-phone.png"><img src="assets/hero/roadmap.png" alt="Roadmap. Build: idea and brand done, system architecture done, backend and API complete, UX/UI and frontend next. Release, all planned: testing and review, demo and beta, public launch, then improve and grow after launch." width="100%"></picture></a>
-</p>
-
-<p align="center">
-  <a href="#how-it-works">How it works</a> ·
-  <a href="#features">Features</a> ·
-  <a href="#concept-mockups">Mockups</a> ·
-  <a href="#architecture-at-a-glance">Architecture</a> ·
-  <a href="#how-it-is-built">How it is built</a> ·
-  <a href="#in-numbers">Numbers</a> ·
-  <a href="docs/status.md">Roadmap</a>
-</p>
+<br>
 
 <p align="center">
   <img src="assets/mockups/04-review-screen.png" alt="Concept mockup of the Loupeline review screen" width="100%">
-  <br><sub><i>Early concept mockup of the review screen. It is not built yet, and the final interface will differ.</i></sub>
+  <br><sub><i>Early concept mockup. The screens are not built yet.</i></sub>
 </p>
 
-This repository documents the product and its engineering. The source code is private; access can be given to reviewers on request.
+<br>
+
+Each agency gets a review portal under its own name, logo and colours. Its clients pin comments on a design, compare versions and approve, and every final approval produces a certificate anyone can verify.
+
+Loupeline is in development and not launched: the backend is built and tested, and the screens come next. This repository documents the product and its engineering. The source code is private; access can be given to reviewers on request.
 
 ---
 
