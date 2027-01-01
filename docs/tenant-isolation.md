@@ -31,7 +31,7 @@ For the platform owner and cross-agency jobs, two shortcuts were rejected: switc
 
 - The **platform role** reads billing data across agencies for the owner's dashboard and the daily subscription jobs, but it has no privileges on agency content. A test lists its privileges and fails if it gains one that is not on a short, written allow-list.
 - The **app role** has no `DELETE` on the file tables; deleting a file goes through a single controlled function, so a bug in a view cannot remove design files.
-- A finished **approval certificate** cannot be edited: a database trigger refuses the change. The public certificate registry is never deleted, so a certificate stays verifiable even after its agency is gone.
+- What a finished **approval certificate** says cannot be edited: a database trigger refuses the change. The public certificate registry is never deleted, so a certificate stays verifiable even after its agency is gone.
 - One user table serves every agency, so there is **no public profile and no people search**: a search across all accounts would let one agency find the people of another. Profile pictures are stored under random names, so a file name (often an email address) never reaches another agency's clients.
 
 ## How it is verified

@@ -2,7 +2,7 @@
 
 The full records are in the private design repository. Each one states the context, the options studied, the decision and its consequences.
 
-Beyond these ten records, every open question met during the build is answered by the owner as a numbered decision in a binding log, and every departure from the architecture is written down with its reason. By December 2026 the log holds 100 decisions.
+Beyond these ten records, every open question met during the build is answered by the owner as a numbered decision in a binding log, and every departure from the architecture is written down with its reason. On 1 January 2027 the log holds 130 decisions.
 
 | ADR | Decision | In short |
 |---|---|---|
@@ -13,6 +13,6 @@ Beyond these ten records, every open question met during the build is answered b
 | 005 | **Direct upload, private storage, an untouched original** | Files go from the browser straight to storage through a signed URL, never through Django. The server verifies the real type and size, fingerprints the file and builds previews in a background task. The original is never modified |
 | 006 | **The approval engine as a state machine** | Stages move only through defined states and events. Each stage runs one round per version, and decisions are stored on the round. Every transition happens in one transaction after locking the file's flow row |
 | 007 | **Plans as data, subscription as a state machine, payment behind an interface** | Limits and features are database columns the platform owner edits. Code asks about features, not plan names. Payment is manual today, as the first provider behind one interface |
-| 008 | **Where the team works, where the client reviews** | The team works on `app.loupeline.com`; clients review on the agency's own subdomain. Chosen partly because Google sign-in cannot work across unlimited subdomains |
+| 008 | **Where the team works, where the client reviews** | The team works on one shared `app` subdomain; clients review on the agency's own subdomain. Chosen partly because Google sign-in cannot work across unlimited subdomains |
 | 009 | **New libraries and their licences** | Eight libraries added beyond the starter base, all licensed for commercial use. PyMuPDF was rejected on purpose because of its AGPL licence |
-| 010 | **Demo isolation** | Visitors try the product without signing up. In every option, no email leaves the demo and no demo certificate can pass as a real one |
+| 010 | **Demo isolation** | Visitors try the product without signing up, each in a private sandbox that is removed after it goes idle. No email leaves the demo and no demo certificate can pass as a real one |

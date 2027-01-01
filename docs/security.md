@@ -1,6 +1,6 @@
 # Security beyond tenant isolation
 
-Tenant isolation is described in [tenant-isolation.md](tenant-isolation.md). This page lists the other measures in the backend today. Items marked *planned* are not built yet.
+Tenant isolation is described in [tenant-isolation.md](tenant-isolation.md). This page lists the other measures in the backend today. The product is not deployed yet.
 
 ## Identity and sessions
 
@@ -21,19 +21,23 @@ Tenant isolation is described in [tenant-isolation.md](tenant-isolation.md). Thi
 - Originals are never modified, and are readable only through short-lived signed links (minutes) after a permission check.
 - The PDF renderer for certificates and receipts can only load the project's own fonts and images embedded in the page, never an outside URL.
 
+## Phone notifications
+
+- A push message says who did what on which file. It never carries the text of a comment.
+- Messages are encrypted for the device and go only to known push services. Revoking a guest's access, or closing an account, removes their devices.
+
 ## Hardening against bad input
 
-- A malformed request from anyone — a broken header, cookie, body or token — is answered with 400 or 415 instead of a server error, and JSON bodies nested deeper than 32 levels are refused. Remaining edge cases of this kind are tracked on a pre-launch checklist.
+- Malformed headers, cookies, bodies and tokens are handled as client errors (400 or 415), and JSON bodies nested deeper than 32 levels are refused.
 - Errors share one shape (`detail` and a stable `code`), so the front end branches on codes, never on translated text.
 - Production settings are checked with `check --deploy` in every gate and in CI.
 
 ## Dependencies and monitoring
 
-- `pip-audit` runs in every gate and in CI. Any ignored advisory is listed by name, with the reason written next to it (for example, code in a dependency that is never executed). New Django vulnerabilities reported in December 2026 were fixed by upgrading before the slice was closed.
+- `pip-audit` runs in every gate and in CI. New Django vulnerabilities reported in December 2026 were fixed by upgrading before the slice was closed.
 - New libraries are added only after their licence is checked for commercial use.
 - Errors are reported to Sentry, with fixed messages and identifiers in tags so that one outage becomes one report, not thousands.
 
 ## Planned before launch
 
-- Closing the pre-launch checklist for malformed requests.
 - Production setup: TLS for every agency subdomain, a separate deploy user, backups with a real restore test, and a delay on deleting files from storage that is longer than the backup retention.
